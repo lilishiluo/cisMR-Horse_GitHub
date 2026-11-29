@@ -1,0 +1,9 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+scene_tbl*.csv
+*_results*/
+01_results/
+03_results*/

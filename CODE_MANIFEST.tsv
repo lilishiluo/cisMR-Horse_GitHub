@@ -1,0 +1,10 @@
+section	file	role
+model	models/cis_mr_horse_jags_norho_0205.R	cisMR-Horse model implementation supplied in the uploaded archive
+model	models/TEcisMR.R	TEcisMR-Horse model implementation supplied in the uploaded archive
+simulation	simulations/cisMR-Horse/cisMRHorse_J20.R	Single-ancestry J=20 simulation script
+simulation	simulations/cisMR-Horse/cisMRHorse_J60.R	Single-ancestry J=60 simulation script
+simulation	simulations/cisMR-Horse/cisMRHorse_J20_仅暴露SNP.R	J=20 exposure-associated-variant-only simulation script
+simulation	simulations/cisMR-Horse/cisMRHorse_J60_仅暴露SNP.R	J=60 exposure-associated-variant-only simulation script
+simulation	simulations/cisMR-Horse/cisMRHorse_weaklyinvalid.R	Weak-pleiotropy simulation script
+simulation	simulations/cisMR-Horse/cisMRHorse_weaklyassociated.R	Weak cross-set association simulation script
+simulation	simulations/TEcisMR-Horse/TEcisMR_run_sim.R	Trans-ethnic simulation script
